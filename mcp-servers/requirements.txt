@@ -1,0 +1,5 @@
+# MCP server dependencies tracked for Dependabot security monitoring
+# Add PyPI-based MCP servers here, e.g.:
+# mcp-server-fetch==0.1.0
+# mcp-server-git==0.1.0
+qiskit-mcp-server==0.3.0

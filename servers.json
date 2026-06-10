@@ -1,0 +1,19 @@
+[
+  {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "io.registry/pypi/qiskit-mcp-server",
+    "description": "PyPI package: qiskit-mcp-server",
+    "version": "0.3.0",
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "qiskit-mcp-server",
+        "version": "0.3.0",
+        "runtimeHint": "uv",
+        "transport": {
+          "type": "stdio"
+        }
+      }
+    ]
+  }
+]
